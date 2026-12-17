@@ -1,0 +1,62 @@
+name: Suggest an Update or Feedback
+description: Plain-English feedback form for scholars, educators, and non-technical reviewers (no Git knowledge required).
+title: "[Feedback]: "
+labels: ["feedback", "needs-triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for reviewing the **Global Seerah Digital Mission** documents or slides!
+        You do not need to know Git or Markdown—just share your suggestion in plain English below.
+  - type: dropdown
+    id: area
+    attributes:
+      label: Which part are you commenting on?
+      options:
+        - Executive Slide Deck (slides.md)
+        - 01 — Scholarly Guidelines & Adab
+        - 02 — YouTube Documentaries & Daily Shorts
+        - 03 — Custom Live Weekend Quiz App
+        - 04 — Web Resource Hub, Podcast & Mobile App
+        - 05 — Immersive Tech (AR / VR / MR)
+        - 06 — Verified AI Seerah Assistant
+        - 07 — Offline School & Masjid Community Kits
+        - General Strategy / Open Decisions
+    validations:
+      required: true
+  - type: dropdown
+    id: feedback_type
+    attributes:
+      label: Type of Feedback
+      options:
+        - Scholarly Correction / Source Reference
+        - New Idea or Feature Suggestion
+        - Clarification or Wording Improvement
+        - Translation / Language Suggestion
+        - Question for the Project Team
+    validations:
+      required: true
+  - type: input
+    id: location
+    attributes:
+      label: Slide Number or Section Heading (Optional)
+      description: Help us find the exact place quickly.
+      placeholder: "e.g., Slide 4 — Custom Live Quiz App, or Section 2.1"
+    validations:
+      required: false
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: Your Suggestion or Correction
+      description: Share what should be added, changed, or reconsidered, and why.
+      placeholder: "Write your feedback in plain English..."
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Supporting Sources or References (Optional)
+      description: If this is a scholarly or historical note, please include book titles, hadith references, or scholar notes if available.
+      placeholder: "e.g., Sahih al-Bukhari #, Ar-Raheeq al-Makhtum p. ..."
+    validations:
+      required: false

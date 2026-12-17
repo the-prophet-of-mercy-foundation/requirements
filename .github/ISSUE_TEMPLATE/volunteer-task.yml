@@ -1,0 +1,82 @@
+name: Volunteer Task
+description: Create a bite-sized, skill-tagged task for global volunteers to pick up.
+title: "[Task]: "
+labels: ["volunteer-task", "help wanted"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this form to define a focused, self-contained task that a volunteer can complete in a few hours to a few days.
+  - type: dropdown
+    id: skill_track
+    attributes:
+      label: Skill Track
+      description: Primary skill area needed for this task.
+      options:
+        - "Scholarship & Research (track:scholarly)"
+        - "Content & Scriptwriting (track:content)"
+        - "Media & Motion Design (track:media)"
+        - "Translation & Localization (track:i18n)"
+        - "Engineering & Product (track:engineering)"
+        - "UI/UX & Print Design (track:design)"
+        - "Immersive AR/VR/MR (track:immersive)"
+        - "Community & QA (track:community)"
+    validations:
+      required: true
+  - type: dropdown
+    id: phase
+    attributes:
+      label: Target Phase
+      options:
+        - Phase 1 (Core Content, Quiz App & Ops)
+        - Phase 2 (Podcast, Web Hub, Mobile App & Print Kits)
+        - Phase 3 (AR/VR/MR & Verified AI Assistant)
+        - Cross-Cutting / Foundation
+    validations:
+      required: true
+  - type: dropdown
+    id: effort
+    attributes:
+      label: Estimated Effort
+      options:
+        - Good First Task (1–2 hours)
+        - Small (Half day)
+        - Medium (1–3 days)
+        - Large (1 week — consider splitting if possible)
+    validations:
+      required: true
+  - type: input
+    id: related_doc
+    attributes:
+      label: Related Requirement Doc
+      description: Which file in docs/ or slide does this task relate to?
+      placeholder: "e.g., docs/03-custom-quiz-app.md"
+    validations:
+      required: false
+  - type: textarea
+    id: description
+    attributes:
+      label: Task Description
+      description: Explain clearly what needs to be done and any background context.
+      placeholder: "Describe the deliverable, inputs, and any constraints..."
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance_criteria
+    attributes:
+      label: Definition of Done (Acceptance Criteria)
+      description: Bullet list of clear checks so the volunteer knows when the task is complete.
+      placeholder: |
+        - [ ] Criterion 1
+        - [ ] Criterion 2
+    validations:
+      required: true
+  - type: checkboxes
+    id: guidelines_check
+    attributes:
+      label: Standards & Review Checklist
+      options:
+        - label: This task requires Scholar Review Panel sign-off before publication.
+          required: false
+        - label: Visual deliverables adhere to zero depiction of human faces/likenesses of the Prophet (peace be upon him) or Companions (Adab standard).
+          required: true
