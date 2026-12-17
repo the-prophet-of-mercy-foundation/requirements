@@ -37,6 +37,7 @@ jobs:
           mkdir -p _site
           if [ -d "assets" ]; then cp -r assets _site/; fi
           npx --yes @marp-team/marp-cli slides.md -o _site/index.html --html --allow-local-files
+          touch _site/.nojekyll
 
       - name: Setup GitHub Pages
         uses: actions/configure-pages@v5
