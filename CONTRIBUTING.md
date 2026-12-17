@@ -37,7 +37,7 @@ Pick a track that matches your skills and check for matching labels in **GitHub 
 2. **Fork** the repository and create a descriptive branch:
    - Example: `docs/quiz-scoring-rules` or `slides/update-phase1-timeline`
 3. **Keep changes focused:**
-   - Edit `slides.md` only for concise executive-level updates (keep slides scannable).
+   - Edit `slides.md` only for concise executive-level updates (keep slides scannable, and use `-` hyphens rather than `*` asterisks for bullet lists so slides render all at once instead of line-by-line).
    - Place detailed specifications in the relevant file inside `docs/`.
    - Place shared visuals, maps, and calligraphy in `assets/` (optimize file sizes and ensure open/cleared licensing).
 4. **Preview Marp slides locally (optional):**
